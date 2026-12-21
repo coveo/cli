@@ -12,7 +12,7 @@
     "dependency-graph": "1.0.0",
     "npm-registry-fetch": "14.0.5",
     "octokit": "2.0.14",
-    "semver": "7.5.2",
+    "semver": "7.8.6",
     "ts-dedent": "2.2.0"
   },
   "devDependencies": {

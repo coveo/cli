@@ -41,7 +41,7 @@
     "is-ci": "3.0.1",
     "isomorphic-fetch": "3.0.0",
     "npm-package-arg": "10.1.0",
-    "semver": "7.5.2",
+    "semver": "7.8.6",
     "ts-dedent": "2.2.0",
     "undici": "6.29.1"
   },
